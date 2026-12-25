@@ -1,16 +1,25 @@
 # Jackaroo Assistant
 
-Android overlay for counting remaining copies of each rank in a WePlay Jackaroo match. See [GLOSSARY.md](GLOSSARY.md) for the domain rules and [AGENTS.md](AGENTS.md) for project guidance.
+[Русская версия](README.ru.md)
 
-Requires JDK 17 and Android SDK 34. Configure the SDK through `ANDROID_HOME` or a local `local.properties` file.
+A small Android overlay for WePlay Jackaroo that keeps track of the remaining copies of each rank. It tracks rounds, marks the ranks in your hand with a green dot, and counts confirmed whole-hand discards. You can correct counts manually or enable auto-click for the “Сбросить все” button.
 
-On Windows:
+## How to use
+
+1. Install the app and allow it to appear over other apps.
+2. Tap **Старт**, approve screen capture, and open WePlay.
+3. Adjust the hand and center card areas if needed.
+
+Auto-click is off by default. To use it, enable the app’s accessibility service in Android settings and turn on auto-click in the widget.
+
+## Build
+
+You need JDK 17 and Android SDK 34. On Windows:
 
 ```powershell
-.\gradlew.bat testDebugUnitTest
-.\gradlew.bat assembleDebug
+.\gradlew.bat testDebugUnitTest assembleDebug
 ```
 
-The debug APK is written to `app/build/outputs/apk/debug/app-debug.apk`. Capture is started by the user; optional auto-click requires manually enabling the Android accessibility service and the widget setting.
+The APK will be in `app/build/outputs/apk/debug/app-debug.apk`.
 
-Local screenshots, photos, photo-derived test data, build output and machine-specific files are excluded from Git. Private image tests are skipped without their local fixtures. See [model-lab/README.md](model-lab/README.md) for saved-frame replay requirements.
+Local screenshots and private test images stay out of Git. Tests that need those images are skipped when they’re missing.
