@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="autoclick_service_name">Jackaroo — автоклик</string>
+    <string name="autoclick_service_description">Нажимает «Сбросить все» в WePlay после проверки кнопки и карт на руке. Работает только при запущенном вами захвате экрана и включённом автоклике в настройках виджета. Служба проверяет открытое приложение, чтобы не нажать в другом окне.</string>
+</resources>

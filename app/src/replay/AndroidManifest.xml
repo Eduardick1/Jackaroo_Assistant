@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <instrumentation
+        android:name="com.jackaroo.screencatch.vision.Replay"
+        android:targetPackage="com.jackaroo.screencatch.replay"/>
+</manifest>
